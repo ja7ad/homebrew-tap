@@ -1,8 +1,8 @@
 class Hydra < Formula
   desc "Fast, resilient, multi-source file retriever and download engine"
   homepage "https://github.com/ja7ad/hydra"
-  url "https://github.com/ja7ad/hydra/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "67365dd1b358de7ba933c4f30f0e9652e8b725ef49237dcfcfd5d82e67cf69de"
+  url "https://github.com/ja7ad/hydra/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "07273a84a873ab55e8dea5b8d194b23d87c5eb467676e83b0899b2da7ef36e6a"
   license "GPL-3.0-or-later"
   head "https://github.com/ja7ad/hydra.git", branch: "main"
 

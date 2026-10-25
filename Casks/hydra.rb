@@ -1,11 +1,11 @@
 cask "hydra" do
-  version "1.1.0"
+  version "1.2.0"
 
   on_macos do
     arch arm: "arm64", intel: "x86_64"
 
-    sha256 arm:   "be34af7945b8a601b7fcb51d3f1e3c664573a0af9424e838bb12f8b738a254e6",
-           intel: "78a926a2d515580881fc4bc34078cfdd54a629e442b466a1a0ab02952f39584d"
+    sha256 arm:   "ca3c0b0c18213e922cac0abc81f6d36cc7fbd06b06cf2a58f7a169f776d32dba",
+           intel: "a7412d549302d6db555d3226488235f9579d8d795c4872485f4ddcea7cb4309e"
 
     url "https://github.com/ja7ad/hydra/releases/download/v#{version}/Hydra-#{version}-#{arch}.dmg"
 
@@ -20,8 +20,8 @@ cask "hydra" do
   on_linux do
     arch arm: "arm64", intel: "amd64"
 
-    sha256 arm:   "1a9c250f1d7720a533512c05bf94744f3bf24bf2f8da4373af01558dc9fa1315",
-           intel: "de5fe63143ebe8b2e34ae669e148e2b7f05267c5466ac159cef8580a2161da8d"
+    sha256 arm:   "89399335212899455e84c8fe6df25ce58f250a66a9db9ef5f931d8537d0c5bfb",
+           intel: "71fe93644b7ea1d97220a95be7dacea67a1a067d3d48bb4d6c2ded2dd81a6700"
 
     url "https://github.com/ja7ad/hydra/releases/download/v#{version}/hydra-#{version}-linux-#{arch}.tar.gz"
 
