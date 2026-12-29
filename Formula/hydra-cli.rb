@@ -2,7 +2,7 @@ class HydraCli < Formula
   desc "Transfer files over many connections and mirrors at once"
   homepage "https://github.com/Sensifai-BV/hydra"
   url "https://github.com/Sensifai-BV/hydra/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "b46d527e2f5d95226e4ecc673c58738085cccf976caa40a081ee9fc2450eb958"
+  sha256 "261a8fb608bded19697f1310603be5e54435aba9787bedd971a2bcb30d78b2eb"
   license "GPL-3.0-or-later"
   head "https://github.com/Sensifai-BV/hydra.git", branch: "main"
 
